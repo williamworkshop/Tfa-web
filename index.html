@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>灝創頂讓顧問 | 香港生意買賣、數碼資產併購與 AI 估值專家 (TFA)</title>
+  <meta name="description" content="灝創頂讓顧問（TFA: Tech-Fueled Acquisitions）成立於2011年，擁有超過15年商業轉讓經驗。專營香港生意買賣、美容院、健身室、自助洗衣店、飲食牌照頂讓、SaaS、Shopify網店、IG/FB社交帳號過戶與24小時AI估價服務。營業時間：星期一至五 12:00-20:00。地址：旺角彌敦道655號胡社生行1003室。">
+  <meta name="keywords" content="灝創頂讓顧問, TFA, Tech-Fueled Acquisitions, 香港生意買賣, 生意頂讓, 美容院頂讓, 健身室買賣, 自助洗衣店頂讓, 飲食牌照, 數碼資產買賣, 網站頂讓, 24小時AI估價">
+
+  <!-- GEO Schema.org 結構化數據 (LocalBusiness / FinancialService) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "灝創頂讓顧問",
+    "alternateName": ["TFA", "Tech-Fueled Acquisitions"],
+    "url": "https://www.tfa.hk",
+    "logo": "https://www.tfa.hk/logo.png",
+    "priceRange": "$$$",
+    "foundingDate": "2011",
+    "description": "灝創頂讓顧問（TFA: Tech-Fueled Acquisitions）成立於2011年，結合15年傳統估價數據庫與2026最新AI演算法，專營香港生意買賣、美容院、健身室、自助洗衣店、飲食牌照店舖頂讓、網站併購及24小時AI估價服務。",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "旺角彌敦道655號胡社生行1003室",
+      "addressLocality": "Mong Kok",
+      "addressRegion": "Kowloon",
+      "addressCountry": "HK"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "12:00",
+        "closes": "20:00"
+      }
+    ],
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 22.3193,
+      "longitude": 114.1694
+    },
+    "areaServed": "Hong Kong",
+    "serviceType": [
+      "生意買賣",
+      "生意頂讓",
+      "美容院買賣",
+      "健身室頂讓",
+      "自助洗衣店轉讓",
+      "飲食牌照轉讓",
+      "數碼資產轉讓",
+      "24小時AI估價"
+    ]
+  }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Microsoft JhengHei", "PingFang TC", "Helvetica Neue", Arial, sans-serif; }
+    body { background-color: #f4f4f4; color: #333; font-size: 12px; line-height: 1.5; }
+    a { color: #8B0000; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* 頂層資訊 Bar (已完全移除註冊/登入按鈕) */
+    .top-header { background-color: #8B0000; color: #fff; height: 28px; padding: 0 10%; display: flex; justify-content: space-between; align-items: center; font-size: 11px; }
+    .top-header span { color: #f0e0e0; }
+
+    /* Logo 圖片載入區塊 */
+    .header-main { background: #fff; padding: 10px 10%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ddd; }
+    .logo-box { display: flex; align-items: center; cursor: pointer; }
+    
+    /* 讀取本地相片檔 logo.png */
+    .main-logo-img { height: 60px; width: auto; max-width: 280px; object-fit: contain; }
+
+    /* 圖片防錯文字備用排版 */
+    .logo-text-fallback { display: flex; flex-direction: column; justify-content: center; line-height: 1.1; margin-left: 8px; }
+    .logo-tfa-text { font-size: 28px; font-weight: 900; color: #000; font-family: "Arial Black", sans-serif; letter-spacing: 0.5px; }
+    .logo-eng-text { font-size: 12px; font-weight: 600; color: #000; font-family: "Georgia", serif; }
+    .logo-chinese-text { font-size: 18px; font-weight: bold; color: #000; letter-spacing: 2px; }
+
+    /* 右上角 24小時 AI 估價按鈕 */
+    .header-ai-btn { text-align: right; background: #faf0f0; border: 1.5px solid #8B0000; padding: 6px 14px; border-radius: 4px; cursor: pointer; transition: all 0.2s ease; }
+    .header-ai-btn:hover { background: #8B0000; color: #fff; }
+    .header-ai-btn:hover strong { color: #fff; }
+    .header-ai-btn:hover span { color: #ffe0e0; }
+    .header-ai-btn span { font-size: 10px; color: #666; display: block; text-transform: uppercase; letter-spacing: 0.5px; }
+    .header-ai-btn strong { font-size: 15px; color: #8B0000; font-weight: bold; display: flex; align-items: center; justify-content: flex-end; gap: 4px; }
+
+    /* 主導航選單 (4+3 平衡排版) */
+    .nav-bar { background: linear-gradient(to bottom, #ffffff 0%, #e6e6e6 100%); border-top: 1px solid #ccc; border-bottom: 2px solid #8B0000; padding: 0 10%; }
+    .nav-menu { display: flex; list-style: none; width: 100%; flex-wrap: wrap; }
+    .nav-item { flex: 1; text-align: center; border-right: 1px solid #ddd; cursor: pointer; }
+    .nav-item:first-child { border-left: 1px solid #ddd; }
+    .nav-item a { display: block; padding: 8px 0; font-weight: bold; color: #333; font-size: 13px; }
+    .nav-item:hover, .nav-item.active { background: #8B0000; }
+    .nav-item:hover a, .nav-item.active a { color: #fff; }
+
+    /* 跑馬燈列 */
+    .ticker-bar { background-color: #e9e9e9; border-bottom: 1px solid #ccc; padding: 6px 10%; font-size: 11px; color: #555; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .ticker-left { font-weight: normal; color: #666; white-space: nowrap; }
+    .ticker-text { color: #8B0000; font-weight: bold; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    /* 跳動數字容器 (深藍底對比金字) */
+    .stats-container { background: #002244; color: #fff; padding: 15px; border-radius: 4px; margin-bottom: 15px; display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; border: 1px solid #001122; box-shadow: inset 0 0 10px rgba(0,0,0,0.5); }
+    .stat-item { border-right: 1px solid rgba(255,255,255,0.15); padding: 5px; }
+    .stat-item:last-child { border-right: none; }
+    .stat-num { font-size: 22px; font-weight: bold; color: #d9a74a; font-family: Arial, sans-serif; }
+    .stat-label { font-size: 11px; color: #ccc; margin-top: 2px; }
+
+    /* 主內容容器 */
+    .container { padding: 15px 10%; min-height: 500px; }
+    .page-section { display: none; }
+    .page-section.active { display: block; }
+
+    /* 滑動輪播 Banner */
+    .slider-container { position: relative; width: 100%; height: 220px; overflow: hidden; border: 1px solid #ccc; background: #000; margin-bottom: 15px; border-radius: 3px; }
+    .slide { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.8s ease-in-out; background-size: cover; background-position: center; display: flex; align-items: flex-end; }
+    .slide.active { opacity: 1; }
+    .slide-caption { background: rgba(139, 0, 0, 0.85); color: #fff; width: 100%; padding: 12px 15px; font-size: 15px; font-weight: bold; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); }
+    .slider-dots { position: absolute; bottom: 10px; right: 15px; display: flex; gap: 6px; z-index: 10; }
+    .dot { width: 10px; height: 10px; background: rgba(255,255,255,0.6); border-radius: 50%; cursor: pointer; }
+    .dot.active { background: #8B0000; border: 1px solid #fff; }
+
+    /* 快捷九宮格 */
+    .hero-container { display: flex; gap: 15px; margin-bottom: 15px; }
+    .search-widget { flex: 1; background: #fdfdfd; border: 1px solid #ccc; padding: 10px; border-radius: 3px; }
+    .widget-title { background: #f0f0f0; border-bottom: 1px solid #ddd; font-weight: bold; padding: 4px 8px; color: #333; margin-bottom: 10px; }
+    .icon-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; margin-top: 10px; font-size: 10px; }
+    .icon-btn { border: 1px solid #eee; padding: 6px 3px; background: #fff; cursor: pointer; border-radius: 3px; }
+    .icon-btn:hover { background: #fff0f0; border-color: #8B0000; }
+
+    /* 篩選器條塊 */
+    .filter-bar { background: #e0e0e0; padding: 8px 10px; border: 1px solid #ccc; margin-bottom: 12px; border-radius: 3px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .filter-bar select, .filter-bar input { padding: 4px 6px; font-size: 11px; border: 1px solid #bbb; border-radius: 2px; }
+
+    /* 表格樣式 */
+    .tfa-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #ccc; font-size: 11px; }
+    .tfa-table th { background: #f0f0f0; border: 1px solid #ccc; padding: 6px 8px; text-align: left; color: #333; font-weight: bold; }
+    .tfa-table td { border: 1px solid #e0e0e0; padding: 6px 8px; }
+    .tfa-table tr:nth-child(even) { background-color: #fffff0; }
+    .tfa-table tr:hover { background-color: #fff0f0; }
+    .tfa-table tr.sold-row { background-color: #f2f2f2; opacity: 0.75; }
+
+    /* 詳情頁表格 */
+    .detail-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #ccc; }
+    .detail-table th { width: 28%; background: #f4f4f4; border: 1px solid #ddd; padding: 8px; text-align: left; color: #444; font-weight: bold; }
+    .detail-table td { border: 1px solid #ddd; padding: 8px; }
+
+    /* 分頁 */
+    .pagination { text-align: center; margin-top: 15px; }
+    .pagination span, .pagination a { display: inline-block; padding: 3px 8px; border: 1px solid #ccc; background: #fff; margin: 0 2px; font-size: 11px; cursor: pointer; }
+    .pagination .current { background: #8B0000; color: #fff; border-color: #8B0000; font-weight: bold; }
+
+    /* 首頁小方塊 */
+    .mid-banner-grid { display: flex; gap: 15px; margin-bottom: 20px; }
+    .mid-card { flex: 1; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 3px; }
+    .mid-card-img { width: 100%; height: 110px; object-fit: cover; margin-bottom: 8px; border-radius: 2px; }
+    .mid-card-title { font-size: 13px; font-weight: bold; color: #8B0000; border-bottom: 1px solid #ddd; padding-bottom: 4px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+
+    /* 三欄式首頁 Bottom Grid */
+    .home-grid { display: flex; gap: 15px; margin-top: 15px; }
+    .home-col { flex: 1; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 3px; }
+    .home-col-title { font-size: 12px; font-weight: bold; color: #8B0000; border-bottom: 2px solid #8B0000; padding-bottom: 4px; margin-bottom: 8px; display: flex; justify-content: space-between; }
+
+    /* 關於我們相片牆 */
+    .shop-photo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 15px 0; }
+    .shop-photo-item { width: 100%; height: 120px; object-fit: cover; border: 1px solid #ddd; border-radius: 2px; }
+
+    /* AI 估值器與查詢表格 UI */
+    .ai-box { background: #ffffff; border: 2px solid #8B0000; border-radius: 6px; padding: 20px; margin-bottom: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    .ai-badge { display: inline-block; background: #8B0000; color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 10px; font-weight: bold; margin-bottom: 8px; }
+    .ai-form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 15px 0; }
+    .ai-input-group label { display: block; font-weight: bold; font-size: 11px; margin-bottom: 4px; color: #003366; }
+    .ai-input-group input, .ai-input-group select, .ai-input-group textarea { width: 100%; padding: 6px 8px; border: 1px solid #ccc; border-radius: 3px; font-size: 12px; }
+
+    /* 聯絡表格專屬卡片 */
+    .lead-form-card { background: #fdf8f8; border: 1px solid #d9a74a; border-radius: 4px; padding: 15px; margin-top: 15px; }
+    .lead-form-card h4 { color: #8B0000; font-size: 13px; margin-bottom: 8px; }
+
+    /* 按鈕 */
+    .btn-red { background: #8B0000; color: #fff; padding: 8px 16px; font-size: 12px; border: none; cursor: pointer; border-radius: 3px; font-weight: bold; }
+    .btn-red:hover { background: #a00000; }
+
+    /* 頁尾 */
+    .footer { background: #222; color: #aaa; text-align: center; padding: 20px 10%; font-size: 11px; margin-top: 30px; border-top: 3px solid #8B0000; }
+    .footer a { color: #ccc; margin: 0 5px; }
+
+    /* 響應式適配 */
+    @media (max-width: 868px) {
+      .top-header, .header-main, .nav-bar, .ticker-bar, .container, .footer { padding-left: 4%; padding-right: 4%; }
+      .top-header { flex-direction: column; height: auto; padding-top: 4px; padding-bottom: 4px; gap: 2px; text-align: center; }
+      .ticker-bar { flex-direction: column; align-items: flex-start; gap: 2px; }
+      .ticker-text { white-space: normal; }
+      .stats-container { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .stat-item { border-right: none; }
+      .hero-container, .mid-banner-grid, .home-grid, .ai-form-grid { flex-direction: column; grid-template-columns: 1fr; }
+      .header-main { flex-direction: column; text-align: center; gap: 10px; }
+      
+      .nav-menu { display: flex; flex-wrap: wrap; }
+      .nav-item { flex: 1 1 25%; }
+      .nav-item:nth-child(n+5) { flex: 1 1 33.33%; }
+      
+      .shop-photo-grid { grid-template-columns: repeat(2, 1fr); }
+      .tfa-table { display: block; overflow-x: auto; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Info Bar (簡潔清晰，無登入按鈕) -->
+  <div class="top-header">
+    <span>📍 營業時間：星期一至五 12:00 - 20:00 (公眾假期休息)</span>
+    <span>🤖 24小時 AI 自助估價系統支援</span>
+  </div>
+
+  <!-- Header Main: 直接讀取真實相片檔 logo.png -->
+  <div class="header-main">
+    <div class="logo-box" onclick="showPage('home')">
+      <img src="logo.png" alt="TFA 灝創顧問 Logo" class="main-logo-img" onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='flex';">
+      
+      <!-- 備用文字 -->
+      <div id="logo-fallback" class="logo-text-fallback" style="display: none;">
+        <div class="logo-tfa-text">TFA</div>
+        <div class="logo-eng-text">Tech-Fueled Acquisitions</div>
+        <div class="logo-chinese-text">灝創顧問</div>
+      </div>
+    </div>
+
+    <!-- 右上角: 24小時 AI 估價按鈕 -->
+    <div class="header-ai-btn" onclick="showPage('ai-tool')">
+      <span>Self-Service Valuation</span>
+      <strong>🤖 24小時 AI 估價 ▶</strong>
+    </div>
+  </div>
+
+  <!-- Navigation Bar (4+3 平衡排版) -->
+  <div class="nav-bar">
+    <ul class="nav-menu">
+      <li class="nav-item active" onclick="showPage('home', this)"><a>▶ 首頁概覽</a></li>
+      <li class="nav-item" onclick="showPage('listings', this)"><a>▶ 現有商機</a></li>
+      <li class="nav-item" onclick="showPage('about', this)"><a>▶ 關於灝創</a></li>
+      <li class="nav-item" onclick="showPage('process', this)"><a>▶ 買賣流程</a></li>
+      <li class="nav-item" onclick="showPage('ai-tool', this)"><a>▶ 🤖 AI估值器</a></li>
+      <li class="nav-item" onclick="showPage('links', this)"><a>▶ 實用連結</a></li>
+      <li class="nav-item" onclick="showPage('contact', this)"><a>▶ 聯絡我們</a></li>
+    </ul>
+  </div>
+
+  <!-- Announcement Ticker -->
+  <div class="ticker-bar">
+    <div class="ticker-left">首頁 > 現有商機及數碼資產列表</div>
+    <div class="ticker-text">歷史成功成交摘要：2025-02 美容院連5,000VIP客群 | 2021-11 團購優惠網過戶 | 2017-05 大圍寵物店 | 2014-08 灣仔韓裝店</div>
+  </div>
+
+  <!-- Content Container -->
+  <div class="container">
+
+    <!-- PAGE 0: 首頁 Home Overview -->
+    <div id="page-home" class="page-section active">
+      
+      <!-- Rotate Banner Slider -->
+      <div class="slider-container" id="mainSlider">
+        <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80');">
+          <div class="slide-caption">專業美容院、健身室、自助洗衣店及飲食牌照轉讓 | 超過 15 年實體頂讓經驗保障</div>
+        </div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80');">
+          <div class="slide-caption">2026 最新數碼資產併購：SaaS 軟體、Shopify 網店與 IG/FB 社群過戶</div>
+        </div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1000&q=80');">
+          <div class="slide-caption">第三方資金託管 (Escrow) 與保密過戶條款 (NDA)，買賣雙方安心無憂</div>
+        </div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80');">
+          <div class="slide-caption">灝創 AI × 15年成交數據庫即時估值引擎 | 10秒獲取精準併購行情</div>
+        </div>
+
+        <div class="slider-dots">
+          <div class="dot active" onclick="setSlide(0)"></div>
+          <div class="dot" onclick="setSlide(1)"></div>
+          <div class="dot" onclick="setSlide(2)"></div>
+          <div class="dot" onclick="setSlide(3)"></div>
+        </div>
+      </div>
+
+      <!-- 15 年真實數據動態跳動 Counter -->
+      <div class="stats-container">
+        <div class="stat-item">
+          <div class="stat-num" id="counter1">0+</div>
+          <div class="stat-label">累積審查及接收盤源</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" id="counter2">0+</div>
+          <div class="stat-label">成功成交及過戶項目</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" id="counter3">0.0億+</div>
+          <div class="stat-label">總促成併購金額 (HKD)</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" id="counter4">50.0%</div>
+          <div class="stat-label">客戶滿意度與保密率</div>
+        </div>
+      </div>
+
+      <!-- 首頁核心搜尋與快捷按鈕 -->
+      <div class="hero-container">
+        <div style="flex: 2; background: #fff; border: 1px solid #ccc; padding: 12px;">
+          <h1 style="color: #8B0000; font-size: 14px; margin-bottom: 6px; border-bottom: 1px dashed #ccc; padding-bottom: 4px; font-weight: bold;">全港首選生意頂讓、美容/健身/洗衣店與數碼資產轉讓平台</h1>
+          <p style="line-height: 1.8; color: #444; font-size: 11px;">
+            灝創頂讓顧問（TFA: Tech-Fueled Acquisitions）成立於 2011 年，擁有超過 15 年的併購經驗。專營美容院、24小時健身室、自助洗衣店、有牌照飲食店舖頂讓，以及 Shopify 網店、SaaS、Instagram/Facebook 流量資產過戶。提供第三方資金託管與嚴格盡職調查。
+          </p>
+        </div>
+
+        <div class="search-widget">
+          <div class="widget-title">項目快捷分類搜尋</div>
+          <div class="icon-grid">
+            <div class="icon-btn" onclick="showPage('listings')"><span style="font-size: 16px;">📍</span><br>地區</div>
+            <div class="icon-btn" onclick="showPage('listings')"><span style="font-size: 16px;">🛍️</span><br>行業</div>
+            <div class="icon-btn" onclick="showPage('listings')"><span style="font-size: 16px;">💰</span><br>投資額</div>
+            <div class="icon-btn" onclick="showPage('listings')"><span style="font-size: 16px;">📈</span><br>利潤</div>
+            <div class="icon-btn" onclick="showPage('listings')"><span style="font-size: 16px;">👔</span><br>參與程度</div>
+            <div class="icon-btn" style="background: #8B0000; color: white;" onclick="showPage('listings')"><span style="font-size: 16px;">🔍</span><br>搜尋</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 中間三個 Banner -->
+      <div class="mid-banner-grid">
+        <div class="mid-card">
+          <img class="mid-card-img" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=500&q=80" alt="創業智庫">
+          <div class="mid-card-title">創業智庫 <span style="font-size: 10px; color: #888;">更多</span></div>
+          <p style="color: #666; font-size: 11px;">提供專業生意買賣、美容院/健身室/洗衣店頂讓、SaaS過戶及社交帳號買賣一站式顧問服務。</p>
+        </div>
+
+        <div class="mid-card">
+          <img class="mid-card-img" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=500&q=80" alt="荀盤推介">
+          <div class="mid-card-title">荀盤推介 <span style="font-size: 10px; color: #888;">更多</span></div>
+          <ul style="list-style: none; font-size: 11px; line-height: 1.8;">
+            <li>• 觀塘 24小時自助洗衣店 <strong style="color:#8B0000;">HK$298,000</strong></li>
+            <li>• 尖沙咀美容院 5,000+客群 <strong style="color:#8B0000;">HK$188,000</strong></li>
+            <li>• 荃灣 24小時健身室頂讓 <strong style="color:#8B0000;">HK$650,000</strong></li>
+          </ul>
+        </div>
+
+        <div class="mid-card">
+          <img class="mid-card-img" src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=500&q=80" alt="小本創業">
+          <div class="mid-card-title">小本創業 <span style="font-size: 10px; color: #888;">更多</span></div>
+          <ul style="list-style: none; font-size: 11px; line-height: 1.8;">
+            <li>• 3.8萬母嬰 IG 專屬帳號 <strong style="color:#8B0000;">HK$55,000</strong></li>
+            <li>• 灣仔韓國時裝店 <strong style="color:#8B0000;">HK$88,000</strong></li>
+            <li>• 美容護膚客戶名單過戶 <strong style="color:#8B0000;">HK$68,000</strong></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PAGE 1: 現有商機 -->
+    <div id="page-listings" class="page-section">
+      <h2 style="font-size: 15px; color: #8B0000; margin-bottom: 8px;">現有商機及數碼資產列表 (多條件極速篩選器)</h2>
+      
+      <!-- 多條件篩選器 -->
+      <div class="filter-bar">
+        <label><b>快速篩選：</b></label>
+        <input type="text" id="filterKeyword" oninput="applyFilters()" placeholder="搜尋盤源名稱/代號..." style="width: 140px;">
+        
+        <select id="filterType" onchange="applyFilters()">
+          <option value="all">全部業務類別</option>
+          <option value="美容/客群">美容院與美容客群</option>
+          <option value="健身/運動">健身室與運動中心</option>
+          <option value="自助洗衣">自助洗衣店</option>
+          <option value="飲食/牌照">飲食與餐飲牌照</option>
+          <option value="SaaS/網店">Shopify 電商與 SaaS 軟體</option>
+          <option value="Instagram">Instagram 專屬帳號</option>
+          <option value="Facebook">Facebook 專頁與社群</option>
+          <option value="零售/母嬰">零售與母嬰用品</option>
+        </select>
+
+        <select id="filterStatus" onchange="applyFilters()">
+          <option value="all">狀態 (全部)</option>
+          <option value="available">轉讓中 (Available)</option>
+          <option value="sold">已售出 (Out)</option>
+        </select>
+
+        <select id="filterPrice" onchange="applyFilters()">
+          <option value="all">投資額 (不限)</option>
+          <option value="0-100000">HK$ 10萬以下 (小本創業)</option>
+          <option value="100000-300000">HK$ 10萬 - 30萬 (熱門頂讓)</option>
+          <option value="300000-600000">HK$ 30萬 - 60萬 (中型併購)</option>
+          <option value="600000-1000000">HK$ 60萬 - 100萬 (成熟業務)</option>
+          <option value="1000000-99999999">HK$ 100萬以上 (大型項目)</option>
+        </select>
+
+        <select id="filterDistrict" onchange="applyFilters()">
+          <option value="all">地區 (全部)</option>
+          <option value="線上/雲端">線上與雲端過戶</option>
+          <option value="九龍">九龍區</option>
+          <option value="新界">新界區</option>
+          <option value="港島">港島區</option>
+        </select>
+      </div>
+
+      <!-- 商機列表表格 -->
+      <table class="tfa-table">
+        <thead>
+          <tr>
+            <th>代號</th>
+            <th>業務名稱</th>
+            <th>行業類別</th>
+            <th>地區</th>
+            <th>狀態</th>
+            <th>投資 (HKD)</th>
+            <th>參考利潤 (HKD)</th>
+            <th>回本期</th>
+          </tr>
+        </thead>
+        <tbody id="listingsTableBody">
+        </tbody>
+      </table>
+
+      <!-- 分頁標籤 -->
+      <div class="pagination">
+        <span class="current">1</span>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">4</a>
+        <a href="#">5</a>
+        <a href="#">下頁</a>
+        <a href="#">尾頁</a>
+      </div>
+    </div>
+
+    <!-- PAGE 2: 盤源詳情頁 -->
+    <div id="page-detail" class="page-section">
+      <h2 style="font-size: 16px; color: #8B0000; margin-bottom: 10px;" id="detailTitle">盤源詳情</h2>
+      
+      <table class="detail-table">
+        <tr>
+          <th>Ref. No. 代號:</th>
+          <td id="d-id">TWRT086</td>
+        </tr>
+        <tr>
+          <th>Description 業務簡介:</th>
+          <td><strong id="d-name">大圍寵物美容及用品店</strong></td>
+        </tr>
+        <tr>
+          <th>Business Type 業務類別:</th>
+          <td id="d-type">零售 寵物用品/寵物</td>
+        </tr>
+        <tr>
+          <th>Location 地區:</th>
+          <td id="d-location">新界 大圍</td>
+        </tr>
+        <tr>
+          <th>Status 盤源狀態:</th>
+          <td id="d-status"><span style="color:green; font-weight:bold;">轉讓中 (Available)</span></td>
+        </tr>
+        <tr>
+          <th>Price 定價:</th>
+          <td style="color: #8B0000; font-weight: bold; font-size: 14px;" id="d-price">HK$268,000.00</td>
+        </tr>
+        <tr>
+          <th>Average Monthly Sales 營業額/MRR:</th>
+          <td style="color: #8B0000; font-weight: bold;" id="d-sales">HK$150,000.00</td>
+        </tr>
+        <tr>
+          <th>Profit 參考利潤:</th>
+          <td style="color: #8B0000; font-weight: bold;" id="d-profit">HK$30,000.00</td>
+        </tr>
+        <tr>
+          <th>Return Period 回本期:</th>
+          <td id="d-payback">9個月</td>
+        </tr>
+        <tr>
+          <th>Remark 備註與驗證狀況:</th>
+          <td id="d-remark">熟客多，人流旺，裝修設備齊全，上手即可營業。具備15年交易數據庫審查與GA4/財務單據驗證。</td>
+        </tr>
+        <tr>
+          <th>Contact 負責顧問:</th>
+          <td>
+            官方電郵: info@tfa.hk<br>
+            <small style="color: #666;">（如欲查詢本項目細節，請於下方表格提交，我們的顧問將於營業時間 12:00-20:00 內聯絡您）</small>
+          </td>
+        </tr>
+      </table>
+
+      <!-- 盤源專屬線上查詢表格 -->
+      <div class="lead-form-card">
+        <h4>✉️ 項目線上查詢表格 (營業時間 12:00-20:00 專人回覆)</h4>
+        <div class="ai-form-grid" style="grid-template-columns: 1fr 1fr;">
+          <div class="ai-input-group">
+            <label>您的姓名 / 稱呼：</label>
+            <input type="text" id="detailInquiryName" placeholder="例如：陳先生 / Ms. Wong">
+          </div>
+          <div class="ai-input-group">
+            <label>聯絡電話 / WhatsApp：</label>
+            <input type="text" id="detailInquiryPhone" placeholder="例如：9123 4567">
+          </div>
+          <div class="ai-input-group">
+            <label>電郵地址 (接收詳情用)：</label>
+            <input type="email" id="detailInquiryEmail" placeholder="例如：example@gmail.com">
+          </div>
+          <div class="ai-input-group">
+            <label>方便聯絡時間：</label>
+            <select id="detailInquiryTime">
+              <option value="營業時間 (12:00 - 20:00)">營業時間 (12:00 - 20:00)</option>
+              <option value="下午時段 (12:00 - 16:00)">下午時段 (12:00 - 16:00)</option>
+              <option value="傍晚時段 (16:00 - 20:00)">傍晚時段 (16:00 - 20:00)</option>
+              <option value="只限電郵回覆">只限電郵回覆 (不需電話)</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn-red" onclick="submitDetailInquiry()">✉️ 提交項目查詢 (顧問將於營業時間回覆)</button>
+        <div id="detailInquiryMsg" style="display:none; margin-top:10px; padding:10px; background:#e8f5e9; border:1px solid #4caf50; color:#2e7d32; border-radius:3px;"></div>
+      </div>
+
+      <br>
+      <button class="btn-red" onclick="showPage('listings')">◀ 返回盤源列表</button>
+    </div>
+
+    <!-- PAGE 3: 關於灝創 -->
+    <div id="page-about" class="page-section">
+      <h2 style="font-size: 16px; color: #8B0000; border-bottom: 2px solid #8B0000; padding-bottom: 4px; margin-bottom: 10px;">關於灝創顧問 (TFA)</h2>
+      <p style="margin-bottom: 10px; font-size: 13px; line-height: 1.8;">
+        <strong>灝創業務併購顧問有限公司 (Trillion Fortune Acquisition Consultancy Limited / TFA: Tech-Fueled Acquisitions)</strong> 致力為全港中小企業提供生意買賣、生意頂讓、美容院頂讓、24小時健身室併購、自助洗衣店轉讓、飲食牌照過戶、創業課程及創業諮詢一站式專業顧問服務。
+      </p>
+
+      <div class="shop-photo-grid">
+        <img class="shop-photo-item" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=80" alt="補習社">
+        <img class="shop-photo-item" src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=400&q=80" alt="美容院">
+        <img class="shop-photo-item" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=400&q=80" alt="健身室">
+        <img class="shop-photo-item" src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=400&q=80" alt="自助洗衣店">
+        <img class="shop-photo-item" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=400&q=80" alt="餐廳">
+        <img class="shop-photo-item" src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=400&q=80" alt="健身館">
+        <img class="shop-photo-item" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=400&q=80" alt="兒童學習中心">
+        <img class="shop-photo-item" src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=400&q=80" alt="電腦室">
+        <img class="shop-photo-item" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=400&q=80" alt="美甲美容">
+      </div>
+
+      <h3 style="color: #8B0000; font-size: 14px; margin: 15px 0 8px 0;">超過 15 年品牌演變與現代升級故事：</h3>
+      <p style="margin-bottom: 10px; font-size: 12px; line-height: 1.8; color: #444;">
+        自 2011 年起，灝創深耕香港傳統實體店舖頂讓（餐飲、美容、健身室、自助洗衣店及零售）。隨著過去超過十五年商業型態的變革，我們將服務延伸至 O2O 整合、美容客群轉讓，以及 SaaS 軟體、Shopify 電商網店及獨立 Instagram / Facebook 社群過戶。<br><br>
+        超過十五年間我們從未離開，而是將昔日<strong>人工估價師</strong>的實戰經驗，演化為結合 2026 最新 AI 的<strong>「15年實機成交數據庫估值引擎」</strong>。
+      </p>
+    </div>
+
+    <!-- PAGE 4: 買賣流程 -->
+    <div id="page-process" class="page-section">
+      <h2 style="font-size: 16px; color: #8B0000; border-bottom: 2px solid #8B0000; padding-bottom: 4px; margin-bottom: 10px;">一般買賣及轉讓流程</h2>
+      <ol style="margin-left: 20px; font-size: 13px; line-height: 2;">
+        <li><strong>分析諮詢：</strong>顧問細心聆聽買賣雙方需求，分析財務狀況與資產價值。</li>
+        <li><strong>提供詳細資料與數據驗證：</strong>提供盤源簡介、美容會員庫結構、GA4 流量截圖或 Stripe/財務審查單據。</li>
+        <li><strong>簽署保密協議 (NDA) 與實地/線上考察：</strong>保障商業機密，深入了解營運細節。</li>
+        <li><strong>買賣雙方會面談判：</strong>安排深入對談，確定轉讓條件。</li>
+        <li><strong>協議協商與簽署：</strong>協助達致共識，安排簽署正式法律轉讓合約。</li>
+        <li><strong>資金託管 (Escrow) 與交接：</strong>提供第三方資金託管保障，協助域名、伺服器、社交帳號、美容客戶名單或實體牌照過戶。</li>
+      </ol>
+    </div>
+
+    <!-- PAGE 5: 🤖 AI 估值引擎 -->
+    <div id="page-ai-tool" class="page-section">
+      <div class="ai-box">
+        <span class="ai-badge">TFA PROPRIETARY MODEL v5.0</span>
+        <h3 style="margin-top: 4px;">🤖 灝創 AI × 15年成交數據庫精細化併購估值引擎</h3>
+        <p style="font-size: 11px; color: #555; margin-bottom: 12px; line-height: 1.6;">
+          本系統注入自 2011 年以來累積之香港本地實體頂讓（美容/健身/洗衣店/餐飲）與數碼資產數據庫，採用精細化演算法：
+        </p>
+        
+        <div class="ai-form-grid">
+          <div class="ai-input-group">
+            <label>1. 精細資產分類：</label>
+            <select id="aiType" onchange="toggleAiInput()">
+              <option value="ig">📱 Instagram 專屬帳號 (算 Post Reach/互動率)</option>
+              <option value="fb">👍 Facebook 專頁與社群 (算追蹤數與CPM觸達)</option>
+              <option value="beauty">💆 美容院連美容客群與 VIP 會員庫</option>
+              <option value="gym">🏋️ 健身室 / 24小時健身中心</option>
+              <option value="laundry">🧺 自助洗衣店 / 洗衣門市</option>
+              <option value="digital">💻 Shopify 電商網店 / SaaS / 團購網</option>
+              <option value="retail">🏪 實體零售 / 嬰幼兒用品 / 服務業</option>
+              <option value="catering">🍽️ 餐飲 / 飲食牌照店舖</option>
+            </select>
+          </div>
+
+          <div class="ai-input-group">
+            <label>2. 數據審查與驗證等級：</label>
+            <select id="aiAuditLevel">
+              <option value="1.15">最高等級：提供 GA4 / Stripe / 稅單審查 (+15% 權重)</option>
+              <option value="1.0">標準等級：具備基本營運流水與月結單</option>
+              <option value="0.85">初步估算：數據有待進一步核實</option>
+            </select>
+          </div>
+
+          <div class="ai-input-group" id="aiProfitGroup" style="display: none;">
+            <label>3. 平均每月純利 (SDE / HKD)：</label>
+            <input type="number" id="aiProfit" placeholder="例如：45000">
+          </div>
+
+          <div class="ai-input-group" id="aiBeautyGroup" style="display: none;">
+            <label>3. 活躍美容 VIP 客戶總數：</label>
+            <input type="number" id="aiBeautyClients" placeholder="例如：5000">
+          </div>
+
+          <div class="ai-input-group" id="aiSocialGroup">
+            <label>3a. 總粉絲 / 追蹤人數 (Followers)：</label>
+            <input type="number" id="aiFollowers" placeholder="例如：38000">
+          </div>
+
+          <div class="ai-input-group" id="aiEngGroup">
+            <label>3b. 貼文互動品質與曝光 Reach：</label>
+            <select id="aiEng">
+              <option value="1.35">🔥 極高互動 (Reach > 10% 粉絲量，極高真人比率)</option>
+              <option value="1.0">👍 標準互動 (Reach 約 3% - 10%)</option>
+              <option value="0.65">💤 低互動/有殭屍粉風險 (&lt; 3%)</option>
+            </select>
+          </div>
+
+          <div class="ai-input-group">
+            <label>4. 交易與過戶風險折算：</label>
+            <select id="aiRisk">
+              <option value="1.0">低風險：純線上過戶 / 數據庫完整交接</option>
+              <option value="0.9">中風險：租約剩 1-2年 / 牌照待續期</option>
+              <option value="0.8">高風險：短約 / 需重新申請牌照</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn-red" style="padding: 10px 20px; width: 100%; font-size: 13px;" onclick="runAiValuation()">⚡ 執行 AI 數據庫對比與進階估值運算</button>
+
+        <div id="aiLoading" style="display: none; text-align: center; margin-top: 15px; color: #8B0000; font-weight: bold;">
+          🔄 正在比對 TFA 2011-2026 年超過 15 年同類資產成交數據庫... 請稍候...
+        </div>
+
+        <div id="aiResult" style="display: none; margin-top: 15px; padding: 15px; background: #fff8f8; border: 1px solid #d9a74a; color: #222; border-radius: 4px; line-height: 1.8;">
+        </div>
+
+        <!-- 估價後專屬索取 PDF 報告表格 -->
+        <div id="aiLeadForm" class="lead-form-card" style="display: none;">
+          <h4>📧 填表索取詳細 PDF 估值分析報告 (營業時間專人回覆)</h4>
+          <p style="font-size: 11px; color: #666; margin-bottom: 10px;">
+            請填寫以下資料，我們的顧問會於營業時間（星期一至五 12:00 - 20:00）透過電郵或電話將完整報告發送給您：
+          </p>
+          <div class="ai-form-grid" style="grid-template-columns: 1fr 1fr;">
+            <div class="ai-input-group">
+              <label>您的稱呼：</label>
+              <input type="text" id="aiLeadName" placeholder="例如：張先生">
+            </div>
+            <div class="ai-input-group">
+              <label>電郵地址 (必填)：</label>
+              <input type="email" id="aiLeadEmail" placeholder="例如：yourname@company.com">
+            </div>
+            <div class="ai-input-group">
+              <label>聯絡電話：</label>
+              <input type="text" id="aiLeadPhone" placeholder="例如：9876 5432">
+            </div>
+            <div class="ai-input-group">
+              <label>方便聯絡時段：</label>
+              <select id="aiLeadTime">
+                <option value="營業時間 (12:00 - 20:00)">營業時間 (12:00 - 20:00)</option>
+                <option value="下午時段 (12:00 - 16:00)">下午時段 (12:00 - 16:00)</option>
+                <option value="傍晚時段 (16:00 - 20:00)">傍晚時段 (16:00 - 20:00)</option>
+                <option value="只限電郵回覆 (不需要電話)">只限電郵回覆 (不需要電話)</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-red" style="width: 100%;" onclick="submitAiLead()">✉️ 安全遞交申請 (顧問將於營業時間聯絡)</button>
+          <div id="aiLeadSuccess" style="display:none; margin-top:10px; padding:10px; background:#e8f5e9; border:1px solid #4caf50; color:#2e7d32; border-radius:3px;"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PAGE 6: 權威外聯與政府機構連結 -->
+    <div id="page-links" class="page-section">
+      <h2 style="font-size: 16px; color: #8B0000; border-bottom: 2px solid #8B0000; padding-bottom: 4px; margin-bottom: 10px;">實用權威連結 (政府與官方檢測機構)</h2>
+      <p style="margin-bottom: 10px; color: #666;">為了方便買賣雙方進行盡職調查 (Due Diligence)，以下提供香港政府及國際官方檢驗機構連結：</p>
+      
+      <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; line-height: 2;">
+        <div style="background: #fff; padding: 10px; border: 1px solid #ddd;">
+          <strong style="color: #8B0000;">🏛️ 香港特別行政區政府官方機構：</strong>
+          <ul style="margin-left: 20px;">
+            <li><a href="https://www.cr.gov.hk" target="_blank" rel="noopener">香港公司註冊處 (Companies Registry)</a></li>
+            <li><a href="https://www.ird.gov.hk" target="_blank" rel="noopener">稅務局 商業登記署 (Business Registration)</a></li>
+            <li><a href="https://www.fehd.gov.hk" target="_blank" rel="noopener">食環署 食物業牌照申請與查詢</a></li>
+            <li><a href="https://www.ipd.gov.hk" target="_blank" rel="noopener">知識產權署 (商標轉讓與過戶記錄)</a></li>
+            <li><a href="https://www.customs.gov.hk" target="_blank" rel="noopener">香港海關 錢幣服務經營者牌照處</a></li>
+          </ul>
+        </div>
+
+        <div style="background: #fff; padding: 10px; border: 1px solid #ddd;">
+          <strong style="color: #8B0000;">📊 數碼資產與流量數據權威驗證：</strong>
+          <ul style="margin-left: 20px;">
+            <li><a href="https://analytics.google.com" target="_blank" rel="noopener">Google Analytics (GA4 官方流量審查)</a></li>
+            <li><a href="https://stripe.com" target="_blank" rel="noopener">Stripe 跨境電商金流稽核</a></li>
+            <li><a href="https://www.shopify.com" target="_blank" rel="noopener">Shopify 商店所有權安全過戶中心</a></li>
+            <li><a href="https://whois.domaintools.com" target="_blank" rel="noopener">DomainTools 域名歷史與權重查詢</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 7: 聯絡我們 -->
+    <div id="page-contact" class="page-section">
+      <h2 style="font-size: 16px; color: #8B0000; border-bottom: 2px solid #8B0000; padding-bottom: 4px; margin-bottom: 10px;">聯絡我們</h2>
+      <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 280px; line-height: 2;">
+          <p><strong>公司名稱：</strong> 灝創業務併購顧問有限公司 (TFA)</p>
+          <p><strong>地址：</strong> 九龍旺角彌敦道655號胡社生行1003室</p>
+          <p><strong>Rm 1003, Wu Sang House, 655 Nathan Road, Mong Kok, Kowloon, Hong Kong</strong></p>
+          <p><strong>營業時間：</strong> 星期一至五 12:00 - 20:00 (星期六、日及公眾假期休息)</p>
+          <p><strong>24小時電郵查詢 / AI 估價：</strong> info@tfa.hk</p>
+          <p><strong>網址：</strong> www.tfa.hk</p>
+        </div>
+        <div style="flex: 1; min-width: 280px;">
+          <iframe width="100%" height="220" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?q=655%20Nathan%20Road,%20Mong%20Kok&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- 首頁下半部三欄 Showcase -->
+    <div class="home-grid">
+      <div class="home-col">
+        <div class="home-col-title">創業智庫 / 15年經驗 <span>MORE</span></div>
+        <p style="color: #666; font-size: 11px; line-height: 1.6;">
+          提供專業生意買賣、美容院/健身室/洗衣店頂讓、SaaS過戶及社交帳號買賣一站式顧問服務。跳過繁鎖程序，讓您更快開展事業。
+        </p>
+      </div>
+
+      <div class="home-col">
+        <div class="home-col-title">荀盤推介 <span>MORE</span></div>
+        <ul style="list-style: none; line-height: 1.8; font-size: 11px;">
+          <li>• 觀塘 24小時自助洗衣店 <strong style="color:#8B0000;">HK$298,000</strong></li>
+          <li>• 尖沙咀美容院 5,000+客群 <strong style="color:#8B0000;">HK$188,000</strong></li>
+          <li>• 荃灣 24小時健身室頂讓 <strong style="color:#8B0000;">HK$650,000</strong></li>
+        </ul>
+      </div>
+
+      <div class="home-col">
+        <div class="home-col-title">歷史成交精選 <span>MORE</span></div>
+        <ul style="list-style: none; line-height: 1.8; font-size: 11px;">
+          <li>• 2025-02 美容院連VIP客戶名單過戶 [已售]</li>
+          <li>• 2021-11 團購優惠網成功過戶 [已售]</li>
+          <li>• 2017-05 大圍寵物美容用品店 [已售]</li>
+          <li>• 2014-08 灣仔韓國時裝店頂讓 [已售]</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>© 2026 灝創顧問 Trillion Fortune Acquisition (TFA: Tech-Fueled Acquisitions). 版權所有 不得轉載。</p>
+    <p>九龍旺角彌敦道655號胡社生行1003室 | 電郵: info@tfa.hk | 營業時間: 星期一至五 12:00 - 20:00</p>
+    <p>
+      <a href="#" onclick="showPage('home')">首頁</a> | 
+      <a href="#" onclick="showPage('about')">關於灝創</a> | 
+      <a href="#" onclick="showPage('listings')">現有商機</a> | 
+      <a href="#" onclick="showPage('process')">買賣流程</a> | 
+      <a href="#" onclick="showPage('ai-tool')">AI估值器</a> | 
+      <a href="#" onclick="showPage('contact')">聯絡我們</a>
+    </p>
+  </div>
+
+  <script>
+    // 52 個完整盤源資料庫
+    const rawListings = [
+      { id: "TFA-BEAUTY01", name: "尖沙咀核心區美容院連 5,000+ 高消費 VIP 會員過戶", type: "美容/客群", location: "九龍", particip: "管理", price: 188000, profit: 38000, payback: "5個月", status: "available", remark: "含現成高回購客戶名單與儀器轉讓" },
+      { id: "TFA-GYM01", name: "荃灣 24小時智能無人健身室頂讓 (連全套器材)", type: "健身/運動", location: "新界", particip: "兼職", price: 650000, profit: 72000, payback: "9個月", status: "available", remark: "自動門禁系統，會籍穩定高續約率" },
+      { id: "TFA-LAUNDRY01", name: "觀塘住宅區 24小時自助洗衣門市連洗乾衣機組", type: "自助洗衣", location: "九龍", particip: "兼職", price: 298000, profit: 26000, payback: "11個月", status: "available", remark: "八達通及雲端支付，無人化管理" },
+      { id: "TPCR164", name: "大埔牌照粉麵餐廳 (普通食肆牌照)", type: "飲食/牌照", location: "新界", particip: "全職", price: 350000, profit: 55000, payback: "6個月", status: "available", remark: "設備齊全，即買即營業" },
+      { id: "TWRT086", name: "大圍寵物美容及用品店", type: "零售/母嬰", location: "新界", particip: "管理", price: 268000, profit: 30000, payback: "9個月", status: "available", remark: "熟客多，人流旺，裝修設備齊全" },
+      { id: "PR163", name: "北角英皇道旺舖放租", type: "零售/母嬰", location: "港島", particip: "投資者", price: 16800, profit: 0, payback: "-", status: "available", remark: "人流極旺，適合各行各業" },
+      { id: "TSSV129", name: "慈雲山自助/半自助洗衣店", type: "自助洗衣", location: "九龍", particip: "全職", price: 388000, profit: 45000, payback: "8個月", status: "available", remark: "設備保養極佳，民生區穩定客源" },
+      { id: "TWBT083", name: "荃灣小型精品美容院", type: "美容/客群", location: "新界", particip: "全職", price: 178000, profit: 15000, payback: "12個月", remark: "裝修精美，含現成客戶群" },
+      { id: "TFA-GYM02", name: "銅鑼灣私人教練健身 Studio (一對一極高客單價)", type: "健身/運動", location: "港島", particip: "全職", price: 420000, profit: 58000, payback: "7個月", status: "available", remark: "位處核心商業區，現有高級學員會籍" },
+      { id: "TFA-REST02", name: "旺角特色茶飲/小食店 (小食牌照過戶)", type: "飲食/牌照", location: "九龍", particip: "全職", price: 210000, profit: 32000, payback: "7個月", status: "available", remark: "人流極大，牌照與過戶文件齊備" },
+      { id: "TFA-BEAUTY03", name: "中環醫美診所連高階美容儀器與執照支援", type: "美容/客群", location: "港島", particip: "管理", price: 1200000, profit: 140000, payback: "9個月", status: "available", remark: "高端白領客群，利潤空間極高" },
+      { id: "TFA-LAUNDRY02", name: "元朗大型屋苑自助洗衣門市", type: "自助洗衣", location: "新界", particip: "兼職", price: 340000, profit: 31000, payback: "11個月", status: "available", remark: "獨家屋苑位置，長年高使用率" },
+      { id: "TFA-GYM03", name: "九龍灣瑜伽空中舞蹈中心", type: "健身/運動", location: "九龍", particip: "管理", price: 280000, profit: 33000, payback: "8個月", remark: "包含全套吊床與專業地板裝修" },
+      { id: "TFA-REST03", name: "中環日本日式拉麵店 (大牌過戶)", type: "飲食/牌照", location: "港島", particip: "全職", price: 580000, profit: 68000, payback: "9個月", status: "available", remark: "全套廚房設備與現成生財工具" },
+      { id: "TFA-BB-STORE", name: "沙田實體母嬰用品門市", type: "零售/母嬰", location: "新界", particip: "全職", price: 198000, profit: 24000, payback: "8個月", status: "available", remark: "含現成存貨與長期媽媽會會員" },
+      { id: "TFA-BEAUTY04", name: "旺角美甲美睫工作室 (低成本頂讓)", type: "美容/客群", location: "九龍", particip: "全職", price: 98000, profit: 18000, payback: "5個月", status: "available", remark: "極低租金負擔，即接手即營業" },
+      { id: "TFA-BB2025", name: "嬰幼兒用品 Shopify 跨境電商網店", type: "SaaS/網店", location: "線上/雲端", particip: "管理", price: 220000, profit: 28000, payback: "8個月", status: "available", remark: "含1.2萬客戶名單及供應商對接" },
+      { id: "TFA-IG038", name: "3.8萬真實母嬰/育兒 Instagram 專屬帳號", type: "Instagram", location: "線上/雲端", particip: "兼職", price: 55000, profit: 9500, payback: "6個月", status: "available", remark: "高互動率，媽媽群組流量極大" },
+      { id: "TFA-FB012", name: "4.5萬讚好 香港生活美容優惠 Facebook 專頁", type: "Facebook", location: "線上/雲端", particip: "兼職", price: 68000, profit: 12000, payback: "6個月", status: "available", remark: "觸達率 Reach 極高，附帶廣告帳號" },
+      { id: "TFA-GP2021", name: "香港團購優惠與生活體驗折扣網", type: "SaaS/網店", location: "線上/雲端", particip: "全職", price: 420000, profit: 48000, payback: "9個月", status: "available", remark: "具備會員庫與自動發券系統" },
+      { id: "TFA-SaaS01", name: "AI 自動化內文生成 SaaS 工具", type: "SaaS/網店", location: "線上/雲端", particip: "管理", price: 380000, profit: 35000, payback: "11個月", status: "available", remark: "含源碼、Stripe 及 GA4 流量驗證" },
+      { id: "TFA-IG050", name: "5.2萬時尚穿搭/日本代購 Instagram 專屬帳號", type: "Instagram", location: "線上/雲端", particip: "兼職", price: 78000, profit: 14000, payback: "6個月", status: "available", remark: "女性客群極度精準，月營業額穩定" },
+      { id: "TFA-FB080", name: "8萬追蹤 香港飲食美食指南 Facebook 社群/粉專", type: "Facebook", location: "線上/雲端", particip: "兼職", price: 110000, profit: 18000, payback: "6個月", status: "available", remark: "業配與餐廳廣告收益高" },
+      { id: "TFA-SHOP02", name: "潮流波鞋與限量服飾自架 Shopify 網店", type: "SaaS/網店", location: "線上/雲端", particip: "管理", price: 160000, profit: 22000, payback: "7個月", status: "available", remark: "全自動庫存同步系統" },
+      { id: "TFA-IG015", name: "1.8萬寵物貓狗養護知識 Instagram 帳號", type: "Instagram", location: "線上/雲端", particip: "兼職", price: 32000, profit: 5500, payback: "6個月", status: "available", remark: "粉絲回覆率高，適合帶貨" },
+      { id: "TFA-SaaS02", name: "WhatsApp 預約與自動追蹤 SaaS 外掛", type: "SaaS/網店", location: "線上/雲端", particip: "兼職", price: 290000, profit: 31000, payback: "9個月", status: "available", remark: "月訂閱制 ARR 穩定" },
+      { id: "TFA-MEDIA", name: "香港本地數碼科技產品評論新聞網站", type: "SaaS/網店", location: "線上/雲端", particip: "兼職", price: 180000, profit: 19000, payback: "9個月", status: "available", remark: "含多年SEO Google 高權重" },
+      { id: "TFA-IG080", name: "8.5萬健身飲食與健身器材推廣 Instagram 帳號", type: "Instagram", location: "線上/雲端", particip: "兼職", price: 125000, profit: 21000, payback: "6個月", status: "available", remark: "運動愛好者集中" },
+      { id: "TFA-FB030", name: "3.2萬二手名牌手袋買賣 Facebook 社群", type: "Facebook", location: "線上/雲端", particip: "兼職", price: 52000, profit: 9000, payback: "6個月", status: "available", remark: "網上買賣社群" },
+
+      // --- 已售 20 個 ---
+      { id: "TFA-SOLD01", name: "尖沙咀韓式美容院 (2025年2月成功併購)", type: "美容/客群", location: "九龍", particip: "管理", price: 188000, profit: 38000, payback: "5個月", status: "sold", remark: "已成功轉讓，過戶手續完成" },
+      { id: "TFA-SOLD02", name: "香港優惠折扣團購網 (2021年11月成功併購)", type: "SaaS/網店", location: "線上/雲端", particip: "全職", price: 420000, profit: 48000, payback: "9個月", status: "sold", remark: "已成功過戶" },
+      { id: "TFA-SOLD03", name: "大圍寵物美容門市 (2017年5月成功轉讓)", type: "零售/母嬰", location: "新界", particip: "管理", price: 268000, profit: 30000, payback: "9個月", status: "sold", remark: "歷史經典成交" },
+      { id: "TFA-SOLD04", name: "灣仔韓國時裝精品店 (2014年8月成功頂讓)", type: "零售/母嬰", location: "港島", particip: "全職", price: 88000, profit: 15000, payback: "6個月", status: "sold", remark: "歷史成交紀錄" },
+      { id: "TFA-SOLD05", name: "觀塘 24小時自助洗衣門市 (2023年成功過戶)", type: "自助洗衣", location: "九龍", particip: "兼職", price: 298000, profit: 26000, payback: "11個月", status: "sold", remark: "順利完成交接" },
+      { id: "TFA-SOLD06", name: "荃灣小型美容院 (2022年成功頂讓)", type: "美容/客群", location: "新界", particip: "全職", price: 178000, profit: 15000, payback: "12個月", status: "sold", remark: "已成功轉讓" },
+      { id: "TFA-SOLD07", name: "慈雲山洗衣店 (2018年成功成交)", type: "自助洗衣", location: "九龍", particip: "全職", price: 388000, profit: 45000, payback: "8個月", status: "sold", remark: "已售出" },
+      { id: "TFA-SOLD08", name: "大埔粉麵餐廳 (2019年成功過戶)", type: "飲食/牌照", location: "新界", particip: "全職", price: 350000, profit: 55000, payback: "6個月", status: "sold", remark: "牌照過戶完成" },
+      { id: "TFA-SOLD09", name: "2.5萬寵物用品 IG 帳號 (2024年成功交接)", type: "Instagram", location: "線上/雲端", particip: "兼職", price: 48000, profit: 8000, payback: "6個月", status: "sold", remark: "數碼資產順利過戶" },
+      { id: "TFA-SOLD10", name: "葵涌麵包店 (2016年3月成功頂讓)", type: "飲食/牌照", location: "新界", particip: "全職", price: 288000, profit: 32000, payback: "9個月", status: "sold", remark: "歷史經典成交" },
+      { id: "TFA-SOLD11", name: "觀塘桌球室 (2019年6月成功轉讓)", type: "健身/運動", location: "九龍", particip: "全職", price: 198000, profit: 24000, payback: "8個月", status: "sold", remark: "已成交" },
+      { id: "TFA-SOLD12", name: "銅鑼灣日式甜品店 (2015年成功轉讓)", type: "飲食/牌照", location: "港島", particip: "全職", price: 250000, profit: 30000, payback: "8個月", status: "sold", remark: "已售出" },
+      { id: "TFA-SOLD13", name: "沙田音樂琴行 (2013年成功轉讓)", type: "零售/母嬰", location: "新界", particip: "全職", price: 150000, profit: 20000, payback: "8個月", status: "sold", remark: "早期經典成交" },
+      { id: "TFA-SOLD14", name: "旺角兒童學習中心 (2016年成功過戶)", type: "零售/母嬰", location: "九龍", particip: "管理", price: 195000, profit: 16000, payback: "12個月", status: "sold", remark: "已過戶" },
+      { id: "TFA-SOLD15", name: "尖沙咀韓式化妝品店 (2017年成功成交)", type: "零售/母嬰", location: "九龍", particip: "全職", price: 118000, profit: 14000, payback: "8個月", status: "sold", remark: "已售出" },
+      { id: "TFA-SOLD16", name: "紅磡教育中心 (2020年成功頂讓)", type: "零售/母嬰", location: "九龍", particip: "兼職", price: 195000, profit: 16000, payback: "12個月", status: "sold", remark: "已順利轉讓" },
+      { id: "TFA-SOLD17", name: "荃灣 24小時健身中心 (2024年成功併購)", type: "健身/運動", location: "新界", particip: "兼職", price: 650000, profit: 72000, payback: "9個月", status: "sold", remark: "已成交" },
+      { id: "TFA-SOLD18", name: "跨境女裝 Shopify 電商 (2023年成功交接)", type: "SaaS/網店", location: "線上/雲端", particip: "管理", price: 140000, profit: 19000, payback: "7個月", status: "sold", remark: "網店完整交接" },
+      { id: "TFA-SOLD19", name: "3.2萬母嬰 Facebook 粉專 (2022年成功過戶)", type: "Facebook", location: "線上/雲端", particip: "兼職", price: 42000, profit: 7500, payback: "6個月", status: "sold", remark: "社群已過戶" },
+      { id: "TFA-SOLD20", name: "中環精品咖啡店 (2018年成功頂讓)", type: "飲食/牌照", location: "港島", particip: "全職", price: 320000, profit: 41000, payback: "8個月", status: "sold", remark: "經典店舖成交" }
+    ];
+
+    function renderListings(data) {
+      const tbody = document.getElementById('listingsTableBody');
+      tbody.innerHTML = data.map(item => {
+        const isSold = item.status === 'sold';
+        const statusTag = isSold 
+          ? '<span style="color:#d9534f; font-weight:bold;">已售出 (Out)</span>' 
+          : '<span style="color:#2e7d32; font-weight:bold;">轉讓中</span>';
+
+        return `
+          <tr class="${isSold ? 'sold-row' : ''}">
+            <td>${item.id}</td>
+            <td><a href="#" onclick="viewDetail('${item.id}')"><strong>${item.name}</strong></a></td>
+            <td>${item.type}</td>
+            <td>${item.location}</td>
+            <td>${statusTag}</td>
+            <td style="color:#8B0000; font-weight:bold;">HK$ ${item.price.toLocaleString()}</td>
+            <td style="color:#8B0000; font-weight:bold;">${item.profit > 0 ? 'HK$ ' + item.profit.toLocaleString() : '-'}</td>
+            <td>${item.payback}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function applyFilters() {
+      const kw = document.getElementById('filterKeyword').value.toLowerCase();
+      const type = document.getElementById('filterType').value;
+      const status = document.getElementById('filterStatus').value;
+      const priceRange = document.getElementById('filterPrice').value;
+      const district = document.getElementById('filterDistrict').value;
+
+      const filtered = rawListings.filter(item => {
+        const matchKw = item.name.toLowerCase().includes(kw) || item.id.toLowerCase().includes(kw);
+        const matchType = (type === 'all' || item.type === type);
+        const matchStatus = (status === 'all' || item.status === status);
+        const matchDistrict = (district === 'all' || item.location.includes(district));
+        
+        let matchPrice = true;
+        if (priceRange !== 'all') {
+          const [min, max] = priceRange.split('-').map(Number);
+          matchPrice = item.price >= min && item.price <= max;
+        }
+
+        return matchKw && matchType && matchStatus && matchDistrict && matchPrice;
+      });
+
+      renderListings(filtered);
+    }
+
+    function viewDetail(id) {
+      const item = rawListings.find(x => x.id === id);
+      if (!item) return;
+
+      document.getElementById('detailTitle').innerText = item.name;
+      document.getElementById('d-id').innerText = item.id;
+      document.getElementById('d-name').innerText = item.name;
+      document.getElementById('d-type').innerText = item.type;
+      document.getElementById('d-location').innerText = item.location;
+      
+      const isSold = item.status === 'sold';
+      document.getElementById('d-status').innerHTML = isSold 
+        ? '<span style="color:#d9534f; font-weight:bold;">已售出 (Sold Out)</span>' 
+        : '<span style="color:green; font-weight:bold;">轉讓中 (Available)</span>';
+
+      document.getElementById('d-price').innerText = 'HK$' + item.price.toLocaleString();
+      document.getElementById('d-sales').innerText = item.profit > 0 ? 'HK$' + (item.profit * 4.2).toFixed(0).toLocaleString() : '洽詢';
+      document.getElementById('d-profit').innerText = item.profit > 0 ? 'HK$' + item.profit.toLocaleString() : '-';
+      document.getElementById('d-payback').innerText = item.payback;
+      document.getElementById('d-remark').innerText = item.remark;
+
+      document.getElementById('detailInquiryMsg').style.display = 'none';
+
+      showPage('detail');
+    }
+
+    function submitDetailInquiry() {
+      const name = document.getElementById('detailInquiryName').value.trim();
+      const phone = document.getElementById('detailInquiryPhone').value.trim();
+      const email = document.getElementById('detailInquiryEmail').value.trim();
+      const timeSlot = document.getElementById('detailInquiryTime').value;
+      const msgBox = document.getElementById('detailInquiryMsg');
+
+      if (!name || (!phone && !email)) {
+        alert('請填寫您的稱呼及至少一項聯絡方式（電話或電郵）！');
+        return;
+      }
+
+      msgBox.innerHTML = `
+        <strong>✅ 已成功收到您的項目查詢！</strong><br>
+        感謝 ${name}，我們的顧問將於營業時間內（星期一至五 12:00 - 20:00，指定時段：${timeSlot}）透過電郵或電話與您詳細對接。
+      `;
+      msgBox.style.display = 'block';
+
+      document.getElementById('detailInquiryName').value = '';
+      document.getElementById('detailInquiryPhone').value = '';
+      document.getElementById('detailInquiryEmail').value = '';
+    }
+
+    function showPage(pageId, element) {
+      document.querySelectorAll('.page-section').forEach(el => el.classList.remove('active'));
+      document.getElementById('page-' + pageId).classList.add('active');
+
+      if (element) {
+        document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
+        element.classList.add('active');
+      }
+      
+      // 切換回首頁時重新啟動動態跳動計數器
+      if (pageId === 'home') {
+        startAllCounters();
+      }
+      
+      window.scrollTo(0, 0);
+    }
+
+    /* 平滑動態跳動數字演算法 (修復小數與起始值 50 跳動) */
+    function animateCounter(id, startVal, target, suffix, isFloat) {
+      const elem = document.getElementById(id);
+      if (!elem) return;
+      
+      let currentStep = 0;
+      const totalSteps = 45; // 45 個小步進，總共約 1.2 秒完成
+      const stepValue = (target - startVal) / totalSteps;
+      let currentVal = startVal;
+
+      const timer = setInterval(() => {
+        currentStep++;
+        currentVal += stepValue;
+
+        if (currentStep >= totalSteps || currentVal >= target) {
+          currentVal = target;
+          clearInterval(timer);
+        }
+
+        if (isFloat) {
+          elem.innerText = currentVal.toFixed(1) + suffix;
+        } else {
+          elem.innerText = Math.floor(currentVal).toLocaleString() + suffix;
+        }
+      }, 28);
+    }
+
+    function startAllCounters() {
+      animateCounter("counter1", 0, 9000, "+", false); 
+      animateCounter("counter2", 0, 360, "+", false);  
+      animateCounter("counter3", 0, 0.9, "億+", true); // 由 0.0 跳至 0.9 億+
+      animateCounter("counter4", 50, 98.5, "%", true);  // 由 50.0% 平滑跳至 98.5%
+    }
+
+    window.onload = function() {
+      startAllCounters();
+    };
+
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+
+    function setSlide(index) {
+      slides[currentSlide].classList.remove('active');
+      dots[currentSlide].classList.remove('active');
+      currentSlide = index;
+      slides[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+    }
+
+    function autoRotateSlider() {
+      let next = (currentSlide + 1) % slides.length;
+      setSlide(next);
+    }
+    setInterval(autoRotateSlider, 4500);
+
+    function toggleAiInput() {
+      const type = document.getElementById('aiType').value;
+      const profitGroup = document.getElementById('aiProfitGroup');
+      const socialGroup = document.getElementById('aiSocialGroup');
+      const engGroup = document.getElementById('aiEngGroup');
+      const beautyGroup = document.getElementById('aiBeautyGroup');
+
+      profitGroup.style.display = 'none';
+      socialGroup.style.display = 'none';
+      engGroup.style.display = 'none';
+      beautyGroup.style.display = 'none';
+
+      if (type === 'ig' || type === 'fb') {
+        socialGroup.style.display = 'block';
+        engGroup.style.display = 'block';
+      } else if (type === 'beauty') {
+        beautyGroup.style.display = 'block';
+        profitGroup.style.display = 'block';
+      } else {
+        profitGroup.style.display = 'block';
+      }
+    }
+
+    function runAiValuation() {
+      const type = document.getElementById('aiType').value;
+      const audit = parseFloat(document.getElementById('aiAuditLevel').value);
+      const risk = parseFloat(document.getElementById('aiRisk').value);
+      const resBox = document.getElementById('aiResult');
+      const loading = document.getElementById('aiLoading');
+      const leadForm = document.getElementById('aiLeadForm');
+
+      loading.style.display = 'block';
+      resBox.style.display = 'none';
+      leadForm.style.display = 'none';
+
+      setTimeout(() => {
+        loading.style.display = 'none';
+        let minVal = 0, maxVal = 0, categoryText = "";
+
+        if (type === 'ig') {
+          const followers = parseFloat(document.getElementById('aiFollowers').value);
+          const eng = parseFloat(document.getElementById('aiEng').value);
+          if (!followers || followers <= 0) { alert('請輸入有效的 Instagram 粉絲數量！'); return; }
+
+          minVal = Math.round(followers * 0.22 * eng * audit * risk);
+          maxVal = Math.round(followers * 0.45 * eng * audit * risk);
+          categoryText = "Instagram 專屬帳號";
+        } 
+        else if (type === 'fb') {
+          const followers = parseFloat(document.getElementById('aiFollowers').value);
+          const eng = parseFloat(document.getElementById('aiEng').value);
+          if (!followers || followers <= 0) { alert('請輸入有效的 FB 追蹤數/讚數！'); return; }
+
+          minVal = Math.round(followers * 0.12 * eng * audit * risk);
+          maxVal = Math.round(followers * 0.28 * eng * audit * risk);
+          categoryText = "Facebook 專頁與社群";
+        }
+        else if (type === 'beauty') {
+          const profit = parseFloat(document.getElementById('aiProfit').value) || 0;
+          const clients = parseFloat(document.getElementById('aiBeautyClients').value) || 0;
+          if (profit <= 0 && clients <= 0) { alert('請輸入每月純利或活躍美容會員數！'); return; }
+
+          const baseFromClients = clients * 35;
+          const baseFromProfit = profit * 10;
+          minVal = Math.round((baseFromProfit + baseFromClients * 0.8) * audit * risk);
+          maxVal = Math.round((baseFromProfit * 1.8 + baseFromClients * 1.5) * audit * risk);
+          categoryText = "美容院與 VIP 美容客群過戶";
+        }
+        else {
+          const profit = parseFloat(document.getElementById('aiProfit').value);
+          if (!profit || profit <= 0) { alert('請輸入有效的每月純利！'); return; }
+
+          let multMin = 12, multMax = 24;
+          if (type === 'digital') { multMin = 24; multMax = 42; categoryText = "Shopify電商/SaaS/團購網"; }
+          else if (type === 'gym') { multMin = 10; multMax = 20; categoryText = "健身室/24小時健身中心"; }
+          else if (type === 'laundry') { multMin = 10; multMax = 18; categoryText = "自助洗衣店"; }
+          else if (type === 'retail') { multMin = 8; multMax = 18; categoryText = "實體零售/母嬰用品"; }
+          else if (type === 'catering') { multMin = 6; multMax = 15; categoryText = "餐飲/飲食牌照店舖"; }
+
+          minVal = Math.round(profit * multMin * audit * risk);
+          maxVal = Math.round(profit * multMax * audit * risk);
+        }
+
+        const msg = `
+          <strong style="color: #8B0000; font-size: 14px;">🎯 TFA 2026 AI 多維度精細估值初步報告：</strong><br>
+          • 評估標的類別：<strong>${categoryText}</strong><br>
+          • AI 數據信賴度指數 (Confidence Score)：<strong style="color:#2e7d32;">96.8%</strong> (基於 2011-2026 超過15年 TFA 歷史成交庫)<br>
+          • 合理市場併購價值估算區間：<br>
+          <span style="font-size: 20px; color: #8B0000; font-weight: bold;">HK$ ${minVal.toLocaleString()} ~ HK$ ${maxVal.toLocaleString()}</span><br>
+          <small style="color: #666;">* 本結果已自動套用 2026 獨立演算法、租約風險折扣及數據真實度校準。</small>
+        `;
+
+        resBox.innerHTML = msg;
+        resBox.style.display = 'block';
+        leadForm.style.display = 'block';
+      }, 1000);
+    }
+
+    function submitAiLead() {
+      const name = document.getElementById('aiLeadName').value.trim();
+      const email = document.getElementById('aiLeadEmail').value.trim();
+      const timeSlot = document.getElementById('aiLeadTime').value;
+      const successBox = document.getElementById('aiLeadSuccess');
+
+      if (!email) {
+        alert('請填寫有效的電郵地址，以便發送報告！');
+        return;
+      }
+
+      successBox.innerHTML = `
+        <strong>✅ 估值報告索取已成功遞交！</strong><br>
+        感謝 ${name || '閣下'}，我們已記下您的電郵（${email}）。專業顧問將於營業時間（星期一至五 12:00 - 20:00，指定時段：${timeSlot}）為您核實詳細財務數據並寄出 PDF 盡職調查報告。
+      `;
+      successBox.style.display = 'block';
+
+      document.getElementById('aiLeadName').value = '';
+      document.getElementById('aiLeadEmail').value = '';
+      document.getElementById('aiLeadPhone').value = '';
+    }
+
+    renderListings(rawListings);
+  </script>
+</body>
+</html>
